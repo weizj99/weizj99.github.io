@@ -222,3 +222,120 @@ html {
     text-align: left;
   }
 }
+
+/* ----------------------------------
+   CV in a pop-up box (assets/js/cv-modal.js)
+   ---------------------------------- */
+
+html.cv-modal-open {
+  overflow: hidden;
+}
+
+html.cv-modal-gutter {
+  scrollbar-gutter: stable;
+}
+
+.cv-modal {
+  width: 52rem;
+  max-width: calc(100vw - 2rem);
+  height: calc(100vh - 2rem);
+  max-height: calc(100vh - 2rem);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--global-border-color);
+  border-radius: 6px;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.cv-modal[open] {
+  display: flex;
+  flex-direction: column;
+  animation: cv-modal-in 0.15s ease-out;
+}
+
+.cv-modal::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+@keyframes cv-modal-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cv-modal[open] {
+    animation: none;
+  }
+}
+
+.cv-modal__bar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 0.4rem 0.5rem 0.4rem 1rem;
+  border-bottom: 1px solid var(--global-border-color);
+  font-size: 0.8rem;
+  line-height: 1.3;
+}
+
+.cv-modal__title {
+  margin-right: auto;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.cv-modal__link {
+  margin-left: 1.2rem;
+  color: var(--global-link-color);
+  text-decoration: none;
+}
+
+.cv-modal__link:hover {
+  color: var(--global-link-color-hover);
+  text-decoration: underline;
+}
+
+.cv-modal__link:focus-visible {
+  color: var(--global-link-color-hover);
+  text-decoration: underline;
+}
+
+.cv-modal__close {
+  margin-left: 1.2rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--global-text-color-light);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--global-text-color);
+  font-family: inherit;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.cv-modal__close span {
+  margin-right: 0.2em;
+  font-size: 1.3em;
+  line-height: 1;
+  vertical-align: -0.08em;
+}
+
+.cv-modal__close:hover {
+  background: var(--global-border-color);
+}
+
+.cv-modal__close:focus-visible {
+  background: var(--global-border-color);
+}
+
+.cv-modal__frame {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  border: 0;
+  background: #525659;
+}
