@@ -15,7 +15,7 @@ My research focuses on Macroeconomics and Industrial Organization, in particular
 
 **Contact**: zhongji [dot] wei [at] upf [dot] edu
 
-**Upcoming Presentations**: EWMES 2026 Warsaw; AEA 2027 Washington DC (poster)
+**Upcoming Presentations**: AEA 2027 Washington DC (poster)
 
 [Curriculum Vitae](/cv/)
 
