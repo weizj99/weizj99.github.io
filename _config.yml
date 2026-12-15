@@ -59,7 +59,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "wei-zhongji"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -74,7 +74,6 @@ author:
   xing             : # Username
   youtube          : # Username
   zhihu            : # Username
-  linkedin         : # "wei-zhongji"
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
